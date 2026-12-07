@@ -68,9 +68,7 @@ Now run:
 gh aw doctor
 ```
 
-This verifies your GitHub CLI [authentication](https://github.github.com/gh-aw/reference/auth/) using the same setup checks `gh-aw` expects before later authoring and compile steps.
-
-Expected result: a success message confirming GitHub CLI authentication. If it fails, use [Side Quest: Install gh-aw Troubleshooting](side-quest-06-01-install-troubleshooting.md), then rerun `gh aw doctor`.
+For what this checks and what a successful result looks like, see [Run a quick diagnostic](06-install-gh-aw.md) in the main install step.
 
 ## Initialize [agentic workflow](https://github.github.com/gh-aw/introduction/overview/) skills
 
