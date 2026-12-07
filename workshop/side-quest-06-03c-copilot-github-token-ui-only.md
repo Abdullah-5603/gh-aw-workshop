@@ -6,27 +6,11 @@
 
 This method stores a [fine-grained Personal Access Token](https://github.github.com/gh-aw/reference/auth/#copilot-default) (PAT) as a repository secret named `COPILOT_GITHUB_TOKEN`. The [agentic workflow](https://github.github.com/gh-aw/introduction/overview/) [engine](https://github.github.com/gh-aw/reference/engines/) picks it up automatically.
 
-## :clipboard: Before You Start
-
-- You have a GitHub account with an active Copilot subscription.
-- You have read [Side Quest: Configure GitHub Copilot Authentication](side-quest-06-03-copilot-token.md) and chosen Method 2.
-
 ## :pencil2: Sub-exercise A: Generate the token
 
-1. Go to [github.com/settings/tokens](https://github.com/settings/tokens) and click **Generate new token (fine-grained)**.
-2. Name the token (for example, gh-aw-copilot) and set an expiry (90 days is a common default). Set a reminder so you rotate the token before it expires.
-3. Set **Repository access** based on your workshop repository visibility:
-   - For a public repository, choose **Public repositories**.
-   - For a private repository, choose **Only select repositories** and pick your repository.
-4. Under [Permissions](https://github.github.com/gh-aw/reference/permissions/) → **Account permissions**, set Copilot requests to Read-only.
-5. Click **Generate token** and copy the value immediately. GitHub shows it only once.
+Complete **Sub-exercise A: Generate the token manually** in [Method 2](side-quest-06-03b-copilot-github-token.md), including its **Before You Start** prerequisites, then return here to store the secret.
 
-> [!IMPORTANT]
-> Copy the token before you navigate away or close the tab. If you miss this window, you must generate a new token.
-
-**Verify:** The token value is visible on screen and copied to your clipboard before continuing.
-
-Quick check:
+Before you continue:
 
 - [ ] I can see a newly created PAT in my token list
 - [ ] I copied the token value before leaving the page
